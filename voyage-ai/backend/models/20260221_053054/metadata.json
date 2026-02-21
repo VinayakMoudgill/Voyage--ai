@@ -1,0 +1,24 @@
+{
+  "version": "20260221_053054",
+  "algorithm": "kmeans",
+  "n_clusters": 4,
+  "metrics": {
+    "silhouette_score": 0.0976115674536619,
+    "davies_bouldin_score": 2.320199280988596,
+    "calinski_harabasz_score": 189.84520440260567,
+    "bic": null,
+    "aic": null
+  },
+  "feature_columns": [
+    "trip_frequency",
+    "avg_booking_value",
+    "destination_diversity",
+    "avg_session_duration",
+    "search_count",
+    "booking_lead_time",
+    "cancellation_rate",
+    "device_usage_ratio",
+    "seasonal_travel_score"
+  ],
+  "segment_names": {
+    

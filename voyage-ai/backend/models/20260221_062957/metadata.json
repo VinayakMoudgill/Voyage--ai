@@ -1,0 +1,313 @@
+{
+  "version": "20260221_062957",
+  "algorithm": "kmeans",
+  "n_clusters": 4,
+  "metrics": {
+    "silhouette_score": 0.0976115674536619,
+    "davies_bouldin_score": 2.320199280988596,
+    "calinski_harabasz_score": 189.84520440260567,
+    "bic": null,
+    "aic": null
+  },
+  "feature_columns": [
+    "trip_frequency",
+    "avg_booking_value",
+    "destination_diversity",
+    "avg_session_duration",
+    "search_count",
+    "booking_lead_time",
+    "cancellation_rate",
+    "device_usage_ratio",
+    "seasonal_travel_score"
+  ],
+  "segment_names": {
+    "0": "Loyal High-Value",
+    "1": "Quick",
+    "2": "Budget Engaged",
+    "3": "Explorer High-Value"
+  },
+  "segment_profiles": [
+    {
+      "segment_id": 0,
+      "name": "Loyal High-Value",
+      "size": 683,
+      "percentage": 35.9,
+      "profile": {
+        "size": 683,
+        "feature_means": {
+          "trip_frequency": {
+            "mean": -0.019033674963396762,
+            "std": 0.6914350938618874,
+            "z_score": 0.013738394674381673
+          },
+          "avg_booking_value": {
+            "mean": 0.2568541305982034,
+            "std": 0.46503132199380925,
+            "z_score": 0.47412290548012637
+          },
+          "destination_diversity": {
+            "mean": -0.7152269399707174,
+            "std": 0.5523298712834682,
+            "z_score": -0.7290132204042139
+          },
+          "avg_session_duration": {
+            "mean": 0.1739342723615645,
+            "std": 0.5142610610588697,
+            "z_score": 0.3521931126054738
+          },
+          "search_count": {
+            "mean": -0.14766925866674255,
+            "std": 0.7546029592081418,
+            "z_score": -0.07630535927505193
+          },
+          "booking_lead_time": {
+            "mean": 0.1798976034095495,
+            "std": 0.8118958837301665,
+            "z_score": 0.09933969826990817
+          },
+          "cancellation_rate": {
+            "mean": 0.0700137529320895,
+            "std": 0.7134103585934644,
+            "z_score": -0.004022528439279049
+          },
+          "device_usage_ratio": {
+            "mean": 0.023743353595139356,
+            "std": 0.5917070490878277,
+            "z_score": 0.03949720003841923
+          },
+          "seasonal_travel_score": {
+            "mean": -0.010541377369237779,
+            "std": 0.568429985603853,
+            "z_score": -0.01802560050183035
+          }
+        },
+        "segment_name": "Loyal High-Value",
+        "marketing_suggestions": [
+          "A/B test personalized recommendations and messaging."
+        ]
+      },
+      "marketing_suggestions": [
+        "A/B test personalized recommendations and messaging."
+      ]
+    },
+    {
+      "segment_id": 1,
+      "name": "Quick",
+      "size": 307,
+      "percentage": 16.2,
+      "profile": {
+        "size": 307,
+        "feature_means": {
+          "trip_frequency": {
+            "mean": -0.030401737242128125,
+            "std": 0.7332262911887145,
+            "z_score": -0.0022992761911643594
+          },
+          "avg_booking_value": {
+            "mean": -0.037738275291011404,
+            "std": 0.5920651010846258,
+            "z_score": 0.09559136427820002
+          },
+          "destination_diversity": {
+            "mean": -0.11237785016286644,
+            "std": 0.670147448818238,
+            "z_score": -0.10675969066628559
+          },
+          "avg_session_duration": {
+            "mean": -1.3768693080830336,
+            "std": 0.7145019333910471,
+            "z_score": -1.5737767342137186
+          },
+          "search_count": {
+            "mean": -0.04805543643532945,
+            "std": 0.6930143162920945,
+            "z_score": 0.05873213217498174
+          },
+          "booking_lead_time": {
+            "mean": 0.02464338140583959,
+            "std": 0.7233767228770311,
+            "z_score": -0.1030489630319495
+          },
+          "cancellation_rate": {
+            "mean": 0.04660698680150417,
+            "std": 0.669054566973541,
+            "z_score": -0.037007521640559184
+          },
+          "device_usage_ratio": {
+            "mean": -0.02453598300436513,
+            "std": 0.5760581595176509,
+            "z_score": -0.042337113420534055
+          },
+          "seasonal_travel_score": {
+            "mean": -0.003698730846539315,
+            "std": 0.5650240477635728,
+            "z_score": -0.006073006220306076
+          }
+        },
+        "segment_name": "Quick",
+        "marketing_suggestions": [
+          "A/B test personalized recommendations and messaging."
+        ]
+      },
+      "marketing_suggestions": [
+        "A/B test personalized recommendations and messaging."
+      ]
+    },
+    {
+      "segment_id": 2,
+      "name": "Budget Engaged",
+      "size": 388,
+      "percentage": 20.4,
+      "profile": {
+        "size": 388,
+        "feature_means": {
+          "trip_frequency": {
+            "mean": -0.12285223367697601,
+            "std": 0.6845321793937769,
+            "z_score": -0.13272525353229928
+          },
+          "avg_booking_value": {
+            "mean": -1.1445878593752388,
+            "std": 0.6740598586554278,
+            "z_score": -1.3266363325880781
+          },
+          "destination_diversity": {
+            "mean": -0.21520618556701032,
+            "std": 0.6417202306260327,
+            "z_score": -0.2128978531750794
+          },
+          "avg_session_duration": {
+            "mean": 0.1408351432291819,
+            "std": 0.5707754262950199,
+            "z_score": 0.31108673042478036
+          },
+          "search_count": {
+            "mean": -0.021373568312256935,
+            "std": 0.7310656184332428,
+            "z_score": 0.09490233885744465
+          },
+          "booking_lead_time": {
+            "mean": -0.0510278736017993,
+            "std": 0.6553219158749292,
+            "z_score": -0.20169364916268526
+          },
+          "cancellation_rate": {
+            "mean": 0.11768475694835699,
+            "std": 0.71155210485761,
+            "z_score": 0.06315581369488316
+          },
+          "device_usage_ratio": {
+            "mean": 0.04426381929079289,
+            "std": 0.586734438759702,
+            "z_score": 0.07427974554007064
+          },
+          "seasonal_travel_score": {
+            "mean": -0.021653614083535288,
+            "std": 0.5830386349555432,
+            "z_score": -0.037436227160048796
+          }
+        },
+        "segment_name": "Budget Engaged",
+        "marketing_suggestions": [
+          "A/B test personalized recommendations and messaging."
+        ]
+      },
+      "marketing_suggestions": [
+        "A/B test personalized recommendations and messaging."
+      ]
+    },
+    {
+      "segment_id": 3,
+      "name": "Explorer High-Value",
+      "size": 522,
+      "percentage": 27.5,
+      "profile": {
+        "size": 522,
+        "feature_means": {
+          "trip_frequency": {
+            "mean": 0.0293742017879949,
+            "std": 0.7271342479845171,
+            "z_score": 0.0820305605337488
+          },
+          "avg_booking_value": {
+            "mean": 0.1287413273470479,
+            "std": 0.5882007383502673,
+            "z_score": 0.30950652062804673
+          },
+          "destination_diversity": {
+            "mean": 1.1293103448275863,
+            "std": 0.6787998645967062,
+            "z_score": 1.1748958268248249
+          },
+          "avg_session_duration": {
+            "mean": 0.07838171224424943,
+            "std": 0.5829589876644028,
+            "z_score": 0.23352473197175927
+          },
+          "search_count": {
+            "mean": -0.09524755625645308,
+            "std": 0.7395944633826173,
+            "z_score": -0.005241976378442701
+          },
+          "booking_lead_time": {
+            "mean": 0.16547952144100303,
+            "std": 0.7871271581459891,
+            "z_score": 0.08054435557008231
+          },
+          "cancellation_rate": {
+            "mean": 0.05873598257805043,
+            "std": 0.7247329565696767,
+            "z_score": -0.01991524836386074
+          },
+          "device_usage_ratio": {
+            "mean": -0.04793074325363346,
+            "std": 0.5940375618189522,
+            "z_score": -0.08199163807602267
+          },
+          "seasonal_travel_score": {
+            "mean": 0.03125477199547422,
+            "std": 0.5729124049829762,
+            "z_score": 0.05498305400475665
+          }
+        },
+        "segment_name": "Explorer High-Value",
+        "marketing_suggestions": [
+          "A/B test personalized recommendations and messaging."
+        ]
+      },
+      "marketing_suggestions": [
+        "A/B test personalized recommendations and messaging."
+      ]
+    }
+  ],
+  "global_insights": [
+    "Travellers are grouped into 4 distinct behavioral segments.",
+    "Largest segment is \"Loyal High-Value\" (35.9% of travellers).",
+    "Highest average booking value is in segment \"Loyal High-Value\"."
+  ],
+  "elbow_scores": {
+    "inertia": [
+      8360.99155070242,
+      7789.620957330223,
+      7315.822571844447,
+      6898.985213075643,
+      6579.937983250513,
+      6320.195175762497,
+      6094.220688721041,
+      5891.892524756989,
+      5777.214107759117
+    ],
+    "silhouette": [
+      0.12152663393442178,
+      0.09984685401415089,
+      0.0976115674536619,
+      0.09963886309618905,
+      0.09870263916023933,
+      0.0989464824682941,
+      0.09889009837343063,
+      0.09410662790604322,
+      0.09090886789216164
+    ]
+  },
+  "run_id": null
+}

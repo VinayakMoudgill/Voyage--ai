@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #1E293B;
+  --color-secondary: #14532D;
+  --color-accent: #C2410C;
+  --color-surface: #F8F6F2;
+  --color-border: #E5E7EB;
+}
+
+html.dark {
+  --color-primary: #F1F5F9;
+  --color-surface: #0F172A;
+  --color-border: #334155;
+}
+
+/* Force dark background so it always applies when dark mode is on */
+html.dark body,
+html.dark #root,
+html.dark #root > div {
+  background-color: #0F172A;
+}
+html.dark main,
+html.dark main > div {
+  background-color: #0F172A;
+}
+html.dark header,
+html.dark aside {
+  background-color: #1E293B !important;
+  border-color: #334155 !important;
+}
+
+body {
+  font-family: Inter, 'DM Sans', system-ui, sans-serif;
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-secondary/30 ring-offset-2 ring-offset-surface;
+}
+
+/* Recharts: legend/tooltip and chart area in dark mode */
+html.dark .recharts-legend-item-text,
+html.dark .recharts-default-tooltip {
+  fill: #E2E8F0 !important;
+  color: #E2E8F0 !important;
+}
+html.dark .recharts-default-tooltip {
+  background-color: #1E293B;
+  border: 1px solid #334155;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+html.dark .recharts-cartesian-grid line,
+html.dark .recharts-xAxis .recharts-text,
+html.dark .recharts-yAxis .recharts-text {
+  stroke: #64748B;
+  fill: #94A3B8;
+}
+html.dark .recharts-surface,
+html.dark .recharts-wrapper {
+  background: transparent;
+}
+
+/* Chart containers: subtle background and clearer axes */
+.recharts-wrapper {
+  border-radius: 0.5rem;
+}
+.recharts-cartesian-grid line {
+  stroke: #E5E7EB;
+  stroke-opacity: 0.8;
+}
+.recharts-xAxis .recharts-text,
+.recharts-yAxis .recharts-text {
+  fill: #64748B;
+  font-size: 12px;
+}
+html.dark .recharts-pie-label-line line {
+  stroke: #64748B;
+}
